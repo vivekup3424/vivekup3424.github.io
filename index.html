@@ -1,20 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Snake Game</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div id="gameContainer">
-      <canvas id="gameCanvas" width="400" height="400"></canvas>
-      <div id="score">Score: 0</div>
-      >
-      <a id="downloadLink" href="#" download="snake_game_log.csv"
-        >Download Log</a
-      >
-    </div>
-    <script src="game.js"></script>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivek Upadhyay, backend engineer</title>
+<meta name="description" content="Backend engineer in Hyderabad working in Go and TypeScript on distributed systems for a fleet of about 8,000 home-automation hubs.">
+<meta property="og:title" content="Vivek Upadhyay, backend engineer">
+<meta property="og:description" content="Go and TypeScript, distributed systems, a fleet of about 8,000 hubs.">
+<meta property="og:url" content="https://vivekup3424.github.io/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Vivek Upadhyay</h1>
+    <p class="lead">I'm a backend engineer in Hyderabad. At Keus Automation I work on the platform that runs 3,000+ smart homes, about 8,000 Raspberry Pi hubs in all, mostly in Go and TypeScript.</p>
+    <nav aria-label="Contact">
+      <a href="mailto:vivekup3424@gmail.com">vivekup3424@gmail.com</a>
+      <a href="https://github.com/vivekup3424">GitHub</a>
+      <a href="https://www.linkedin.com/in/vivekup3424">LinkedIn</a>
+      <a href="https://leetcode.com/u/vivekup3424">LeetCode</a>
+    </nav>
+  </header>
+
+  <section aria-labelledby="changed">
+    <h2 id="changed">What changed</h2>
+    <table>
+      <thead><tr><th scope="col">At Keus</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Finding the cause of a site issue<small>Distributed tracing with OpenTelemetry, structured logs, alerts and dashboards across the cloud services</small></th><td>~4 h</td><td>&lt;10 min</td></tr>
+        <tr><th scope="row">Camera stream reconnect<small>Connection reuse in a Go WebRTC service, which also cut memory by about 35%</small></th><td>~4 s</td><td>&lt;1.5 s</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Work</h2>
+    <h3>Keus Automation <span>Software Engineer, December 2024 to now</span></h3>
+    <ul>
+      <li>Co-developed the migration that moved 3,000+ homes to a new platform version with zero downtime, using staged releases, feature flags and automatic rollback.</li>
+      <li>Co-developed a durable job library in Go on NATS JetStream and MongoDB. Every software update to the fleet runs through it, with retries and crash recovery.</li>
+      <li>Implemented the auth framework in Go that 12 services use over REST and gRPC: role-based and attribute-based permissions, OTP login, API tokens and short-lived JWTs.</li>
+      <li>Built a voice assistant that runs on a Raspberry Pi 5. A Rasa model handles common requests in about 1.2 s and hands the rest to a small quantized language model.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <h3><a href="https://github.com/vivekup3424/rootfix">Rootfix</a> <span>Go, Python, Kafka. In progress</span></h3>
+    <p>An agent that traces production errors back to their cause. The working part is a log pipeline that turns a flood of stack traces into one incident per bug, at about 260,000 events a second on synthetic logs, plus a demo shop with six injectable bugs to test against. Root-cause search and drafted pull requests come next.</p>
+    <h3><a href="https://github.com/vivekup3424/ratelimiter">Rate limiter</a> <span>Go, Redis, Lua</span></h3>
+    <p>Token-bucket limits per route and per client, set in YAML. Several copies share buckets through Redis, and one Lua script takes each token so two copies can't both take the last one.</p>
+    <h3><a href="https://github.com/vivekup3424/Adaptive-Network-Monitoring">eBPF latency monitor</a> <span>eBPF, C, Python, Prometheus</span></h3>
+    <p>Measures TCP connect and DNS latency per host from kernel probes and exports it to Prometheus and Grafana.</p>
+  </section>
+
+  <section aria-labelledby="background">
+    <h2 id="background">Background</h2>
+    <p>B.Tech in Computer Science and Engineering from ABV-IIITM Gwalior, 2025 (CGPA 8.42). LeetCode Knight: contest rating 2028, top 2.3%, with over 1,200 problems solved.</p>
+  </section>
+
+  <footer><p>This address used to be a <a href="snake/">game of Snake</a>. It still works.</p></footer>
+</main>
+</body>
 </html>
